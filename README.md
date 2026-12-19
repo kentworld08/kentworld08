@@ -17,7 +17,6 @@
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [Damoscky/laravel-accounting-finance-package](https://github.com/Damoscky/laravel-accounting-finance-package)
 2. ⭐ Starred [Damoscky/laravel-ecommerce-package](https://github.com/Damoscky/laravel-ecommerce-package)
-3. ⬆️ Pushed undefined commit(s) to [kentworld08/kentworld08](https://github.com/kentworld08/kentworld08)
 <!--RECENT_ACTIVITY:end-->
 ---
 
